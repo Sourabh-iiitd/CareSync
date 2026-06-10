@@ -36,5 +36,5 @@ The database architecture heavily utilizes Foreign Keys, Unique Keys, and explic
 
 This is a group project developed by:
 * **Sourabh (2024563)**
-* **Sandeep (2024504**
+* **Sandeep (2024504)**
 * **Anushka (2024093)**
